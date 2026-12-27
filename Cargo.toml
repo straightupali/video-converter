@@ -1,0 +1,19 @@
+[package]
+name = "video-converter"
+version = "1.0.0"
+edition = "2024"
+description = "Drag-and-drop video converter for Windows"
+repository = "https://github.com/straightupali/video-converter"
+
+[dependencies]
+eframe = "0.38.1"
+rfd = "0.18.0"
+
+[profile.dev.package."*"]
+opt-level = 1
+
+[profile.release]
+strip = true
+
+[build-dependencies]
+winresource = "0.1.34"
